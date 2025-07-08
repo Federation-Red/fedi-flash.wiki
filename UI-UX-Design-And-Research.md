@@ -55,5 +55,8 @@ It will give an overview of the key features we should implement
 
 ### Wireframes
 
-todo
+## Home menu
+
+![fedi-flash-home-menu](https://github.com/user-attachments/assets/3b82e2d2-f2e2-4b39-a652-3ec7019da5ad)
+
 
