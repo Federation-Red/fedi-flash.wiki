@@ -59,4 +59,14 @@ It will give an overview of the key features we should implement
 
 ![fedi-flash-home-menu](https://github.com/user-attachments/assets/3b82e2d2-f2e2-4b39-a652-3ec7019da5ad)
 
+## My Flashcards menu
 
+<img width="901" height="451" alt="fedi-flash-flashcard-menu drawio" src="https://github.com/user-attachments/assets/ae355caa-980c-43c7-a645-a6b3294acda5" />
+
+## Set Creation Menu
+
+<img width="901" height="451" alt="fedi-flash-flashcard-creation-menu drawio" src="https://github.com/user-attachments/assets/90110532-39b7-4297-a212-a985746cd7aa" />
+
+## Set View Screen
+
+<img width="911" height="551" alt="fedi-flash-flashcard-set-viewing-screen drawio" src="https://github.com/user-attachments/assets/9541effe-07d8-4457-8bea-c811b2a93d8f" />
