@@ -70,3 +70,7 @@ It will give an overview of the key features we should implement
 ## Set View Screen
 
 <img width="911" height="551" alt="fedi-flash-flashcard-set-viewing-screen drawio" src="https://github.com/user-attachments/assets/9541effe-07d8-4457-8bea-c811b2a93d8f" />
+
+## Search Screen
+
+<img width="801" height="451" alt="fedi-flash-search-screen drawio" src="https://github.com/user-attachments/assets/2c95e19d-a9ec-4fad-a1d4-85d62339a10d" />
